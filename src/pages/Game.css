@@ -1,0 +1,65 @@
+.left-1 {
+    background-color: rgba(0,0,0,0.5);
+    flex: 0.8;
+}
+.left-1 h2 {
+    font-size: 40px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.day-night-h2 {
+    text-shadow: 
+        -2px 0px 0 #cd1e47, /* Casts shadow directly to the left */
+         0px 2px 0 #cd1e47, /* Casts shadow directly to the bottom */
+        -2px 2px 0 #cd1e47; /* Fills in the bottom-left diagonal corner gap */
+}
+.left-1 h2 strong {
+    color: #cd1e47;
+}
+.left-2 {
+    background-color: rgba(0,0,0,0);
+    flex: 1.5;
+}
+.left-3 {
+    background-color: rgba(0,0,0,0.5);
+    flex: 0.8;
+}
+.game-div {
+    background-color: #28222e; 
+    background-image: url("../perlin_noise_2.png");
+    background-blend-mode: luminosity;
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+}
+.role-div {
+  border: 2px solid var(--role-color);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+  background-color: rgba(0,0,0,0.5);
+}
+.dead-alive-list {
+    list-style: none;
+    background-color: rgba(0,0,0,0.9);
+}
+.dead-alive-list li {
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+    padding-left: 30px;
+}
+.list-heading {
+    font-size: 30px;
+    color: white;
+    padding: 15px;
+    text-shadow: 
+        -2px 0px 0 #cd1e47, /* Casts shadow directly to the left */
+         0px 2px 0 #cd1e47, /* Casts shadow directly to the bottom */
+        -2px 2px 0 #cd1e47; /* Fills in the bottom-left diagonal corner gap */
+}

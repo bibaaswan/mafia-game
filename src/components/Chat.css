@@ -1,0 +1,48 @@
+.chat-div {
+    background-color: rgba(0,0,0,0,5);
+    padding: 20px;
+}
+.chat-tab {
+  padding: 10px 20px;
+  border-radius: 2px;
+  border: none;
+  background: transparent;
+  color: #cd1e47;
+  cursor: pointer;
+  border: 2px solid #cd1e47;
+}
+
+.chat-tab--active {
+  background: #cd1e47;
+  color: white;
+}
+
+.chat-tab--active-mafia {
+  background: #cd1e47;
+  color: white;
+}
+.message-div {
+    background-color: rgba(0,0,0,0.5);
+    padding: 20px;
+    height: 590px;
+    margin-bottom: 20px;
+    border: 2px solid rgba(255,255,255,0.4);
+}
+.chat-bottom-button {
+    background-color: #cd1e47;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 2px;
+}
+.chat-input {
+    outline: none;
+    background-color: rgba(255,255,255,0.9);
+    width: 300px;
+    margin-right: 10px;
+    padding-left: 10px;
+}
+.chat-input:focus {
+    border: 2px solid #cd1e47
+}

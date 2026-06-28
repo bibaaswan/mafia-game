@@ -1,0 +1,153 @@
+@view-transition {
+    navigation: auto;
+}
+.login-div {
+    background-color: #151317; 
+    background-image: url("../perlin_noise_2.png");
+    background-blend-mode: luminosity;
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.login-div h1 {
+    color: #cd1e47;
+    font-size: 300px;
+    margin-bottom: 20px;
+  text-shadow: 
+    -6px 0px 10px black, 
+     0px 6px 10px black, 
+    -6px 6px 10px black; 
+}
+.login-div button {
+    font-size: 30px;
+    padding: 20px;
+    color: #cd1e47;
+    font-weight: 700;
+    border: 3px solid #cd1e47;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top:10px;
+}
+.login-div button:hover {
+    background-color: #cd1e47;
+    color: white
+}
+
+.home-div {
+    background-color: #28222e; 
+    background-image: url("../perlin_noise_2.png");
+    background-blend-mode: luminosity;
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-div h2 {
+    color:white;
+    font-size: 70px;
+    margin: 10px;
+    margin-bottom: 40px;
+    text-shadow: 
+        -2px 0px 0 #cd1e47, /* Casts shadow directly to the left */
+         0px 2px 0 #cd1e47, /* Casts shadow directly to the bottom */
+        -2px 2px 0 #cd1e47; /* Fills in the bottom-left diagonal corner gap */
+}
+.home-div p {
+    color: white;
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.home-div button {
+    font-size: 20px;
+    padding: 15px;
+    color: #cd1e47;
+    font-weight: 700;
+    border: 2px solid #cd1e47;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 10px;
+}
+.home-div button:hover {
+    background-color: #cd1e47;
+    color: white
+}
+.dark-container-div {
+    background-color: rgba(0,0,0,0.5);
+    padding: 15px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+}
+.dark-container-div input {
+    border: 2px solid white;
+    padding: 20px;
+    font-size: 20px;
+    outline: none;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.dark-container-div input:focus {
+    border: 2px solid #cd1e47 
+}
+.dark-container-div p {
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+.nickname-div {
+    background-color: #28222e; 
+    background-image: url("../perlin_noise_2.png");
+    background-blend-mode: luminosity;
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.nickname-div h2 {
+    color:white;
+    font-size: 70px;
+    margin: 10px;
+    text-shadow: 
+        -2px 0px 0 #cd1e47, /* Casts shadow directly to the left */
+         0px 2px 0 #cd1e47, /* Casts shadow directly to the bottom */
+        -2px 2px 0 #cd1e47; /* Fills in the bottom-left diagonal corner gap */
+}
+.nickname-div p {
+    color: white;
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.dark-container-div button {
+    font-size: 20px;
+    padding: 20px;
+    color: #cd1e47;
+    font-weight: 700;
+    border: 2px solid #cd1e47;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 15px;
+}
+.dark-container-div button:hover {
+    background-color: #cd1e47;
+    color: white
+}

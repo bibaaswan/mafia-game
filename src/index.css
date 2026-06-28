@@ -1,0 +1,33 @@
+@font-face {
+  font-family: "rocks";
+  src: url("/fonts/rocks.otf") format("opentype");
+  font-weight: 200;
+}
+::selection {
+  background-color: #a11939; /* The highlight background color */
+  color: #ffffff;           /* The text color when highlighted */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "rocks", sans-serif; /* or whatever font you chose */
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f5f5;
+  color: #333;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  letter-spacing: 3px;
+}
+
+input {
+  font-family: inherit;
+}

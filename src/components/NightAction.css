@@ -1,0 +1,18 @@
+h3 {
+    color: white;
+    text-shadow: -3px 0 0 #cd1e47;
+    font-size: 40px;
+    padding-left: 30px;
+    margin-bottom: 15px;
+}
+.choice-list-element {
+    background-color: #cd1e47be;
+    color: white;
+    padding-left: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 35px;
+    margin: 15px;
+    margin-right: 30px;
+    cursor: pointer;
+}

@@ -1,0 +1,80 @@
+.lobby-div {
+    background-color: #28222e; 
+    background-image: url("../perlin_noise_2.png");
+    background-blend-mode: luminosity;
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+}
+.lobby-div h2 {
+    color:white;
+    font-size: 70px;
+    margin: 10px;
+    text-shadow: 
+        -2px 0px 0 #cd1e47, /* Casts shadow directly to the left */
+         0px 2px 0 #cd1e47, /* Casts shadow directly to the bottom */
+        -2px 2px 0 #cd1e47; /* Fills in the bottom-left diagonal corner gap */
+}
+.lobby-div h2 strong {
+    color:#cd1e47;
+    text-shadow: 
+        -2px 0px 0 black,
+        0px 2px 0 black, 
+        -2px 2px 0 black; 
+}
+.lobby-div p {
+    color: white;
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.lobby-div button {
+    font-size: 20px;
+    padding: 20px;
+    color: #cd1e47;
+    font-weight: 700;
+    border: 2px solid #cd1e47;
+    background-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 15px;
+}
+.lobby-div button:hover {
+    color: white;
+    background-color: #cd1e47;
+}
+.left-side {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.right-side {
+    background-color: rgba(0,0,0,0.5);
+    flex: 1;
+    padding: 30px;
+    border-left: 3px solid #cd1e47;
+}
+.right-side h3 {
+    color: white;
+    font-size: 50px;
+    text-shadow: 
+        -1.5px 0px 0 #cd1e47, /* Casts shadow directly to the left */
+         0px 1.5px 0 #cd1e47, /* Casts shadow directly to the bottom */
+        -1.5px 1.5px 0 #cd1e47; /* Fills in the bottom-left diagonal corner gap */
+    margin-left: 20px;
+}
+.right-side li {
+    color: white;
+    font-size: 30px;
+}
+.right-side ul {
+    margin-top: 20px;
+    margin-left: 10px;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.7);
+    border-top: 3px solid #cd1e47;
+    width: 100%;
+}
